@@ -29,7 +29,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'music_analyzer = music_analyzer.music_analyzer_node:main'
+            'music_analyzer = music_analyzer.music_analyzer_node:main',
+            'oscillator_control = music_analyzer.oscillator_node:main'
         ],
     },
 )
